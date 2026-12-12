@@ -1,6 +1,6 @@
 # Smart Irrigation Demo — Product Spec (v0.1)
 
-Status: Stage 1 (co-design) complete — 2026-12-11.
+Status: Stages 1–3 complete — 2026-12-11. Live: https://juanjo-muela-cascallana.github.io/smart-irrigation-demo/
 Next: Stage 2 (research) fills in every value marked `[R]` with a cited number.
 
 ## 1. Purpose
