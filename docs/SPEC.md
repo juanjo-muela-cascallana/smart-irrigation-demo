@@ -1,7 +1,7 @@
 # Smart Irrigation Demo — Product Spec (v0.1)
 
 Status: Stages 1–3 complete — 2026-12-11. Live: https://juanjo-muela-cascallana.github.io/smart-irrigation-demo/
-Next: Stage 2 (research) fills in every value marked `[R]` with a cited number.
+Values marked `[R]` are now cited in `src/data/assumptions.ts` and `docs/RESEARCH.md`.
 
 ## 1. Purpose
 
